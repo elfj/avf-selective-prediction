@@ -1,0 +1,46 @@
+# Data (patient privacy - only top-level data/ folder)
+/data/
+*.npz
+*.wav
+*.mat
+*.e4k
+*.xlsx
+
+# Results with patient data
+results/beats/
+results/sqi/
+results/ensemble_hybrid_results.json
+results/phase3_v2_results.json
+
+# Credentials
+telegram_config.json
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office docs (not part of code)
+*.docx
+*.pptx
+# Note: PDF figures in results/figures/ ARE tracked
+
+# Temporary
+*.tmp
+*.log
